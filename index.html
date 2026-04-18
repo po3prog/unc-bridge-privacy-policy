@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Политика конфиденциальности UNC Bridge for Google Sheets™</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f8fb;
+        --card: #ffffff;
+        --text: #1d2433;
+        --muted: #5d6472;
+        --line: #d9deea;
+        --accent: #0b57d0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+        background: linear-gradient(180deg, #eef3ff 0%, var(--bg) 220px);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 32px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+        margin: 0 0 16px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      h2 {
+        font-size: 22px;
+        margin-top: 32px;
+      }
+
+      p,
+      ul {
+        margin: 0 0 16px;
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      .eyebrow {
+        color: var(--accent);
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      code {
+        font-family: Consolas, "Courier New", monospace;
+        background: #f3f6fb;
+        border: 1px solid #e0e7f2;
+        border-radius: 6px;
+        padding: 1px 6px;
+      }
+
+      @media (max-width: 640px) {
+        .card {
+          padding: 24px 18px;
+          border-radius: 14px;
+        }
+
+        h1 {
+          font-size: 26px;
+        }
+
+        h2 {
+          font-size: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <article class="card">
+        <div class="eyebrow">UNC Bridge for Google Sheets™</div>
+        <h1>Политика конфиденциальности</h1>
+        <p class="muted">Дата версии: 18 апреля 2026 года</p>
+
+        <p>
+          <strong>UNC Bridge for Google Sheets™</strong> — это браузерное расширение
+          для Google Chrome и совместимых браузеров на базе Chromium.
+        </p>
+
+        <p>
+          Расширение предназначено для обработки специальных служебных ссылок на
+          страницах <code>docs.google.com/spreadsheets/*</code> и передачи
+          структурированных запросов локальному Windows-клиенту через механизм
+          Native Messaging.
+        </p>
+
+        <h2>Какие данные обрабатываются</h2>
+        <p>
+          Расширение может обрабатывать следующие данные, если они присутствуют в
+          кликнутой служебной ссылке:
+        </p>
+        <ul>
+          <li>значения параметров ссылки;</li>
+          <li>имена папок;</li>
+          <li>внутренние идентификаторы;</li>
+          <li>диагностические сообщения и коды ошибок;</li>
+          <li>локальное техническое состояние соединения с зарегистрированным локальным клиентом.</li>
+        </ul>
+
+        <h2>Как используются данные</h2>
+        <p>Данные используются только для следующих целей:</p>
+        <ul>
+          <li>распознавание поддерживаемых служебных ссылок в Google Sheets;</li>
+          <li>базовая валидация параметров ссылки;</li>
+          <li>передача запроса локальному Windows-клиенту на устройстве пользователя;</li>
+          <li>отображение диагностических сообщений пользователю;</li>
+          <li>сохранение последнего диагностического состояния в локальном хранилище браузера.</li>
+        </ul>
+
+        <h2>Передача данных</h2>
+        <p>
+          Расширение не предназначено для отправки обработанных параметров ссылки
+          на внешние интернет-серверы разработчика.
+        </p>
+        <p>Данные из служебной ссылки могут быть переданы:</p>
+        <ul>
+          <li>локальному Windows-клиенту, зарегистрированному на устройстве пользователя через Native Messaging;</li>
+          <li>самому браузеру в рамках локального хранилища расширения.</li>
+        </ul>
+
+        <h2>Хранение данных</h2>
+        <p>
+          Последнее диагностическое состояние сохраняется в локальном хранилище
+          расширения браузера, чтобы пользователь и служба поддержки могли видеть:
+        </p>
+        <ul>
+          <li>последний обработанный путь;</li>
+          <li>последнее сообщение об ошибке;</li>
+          <li>состояние связи с локальным клиентом.</li>
+        </ul>
+
+        <h2>Продажа и рекламное использование данных</h2>
+        <p>Расширение не предназначено для:</p>
+        <ul>
+          <li>продажи пользовательских данных;</li>
+          <li>использования пользовательских данных для рекламных целей;</li>
+          <li>использования пользовательских данных для оценки платёжеспособности или кредитования.</li>
+        </ul>
+
+        <h2>Безопасность</h2>
+        <p>
+          Расширение использует только заявленные в <code>manifest.json</code>
+          разрешения и ограничено страницами
+          <code>https://docs.google.com/spreadsheets/*</code>.
+        </p>
+
+        <h2>Контакты</h2>
+        <p>По вопросам конфиденциальности можно использовать следующие контакты:</p>
+        <ul>
+          <li>email: через GitHub Issues в репозитории поддержки</li>
+          <li>владелец продукта: po3prog</li>
+          <li>адрес страницы поддержки: https://github.com/po3prog/unc-bridge-privacy-policy</li>
+        </ul>
+
+        <h2>Дополнительная оговорка</h2>
+        <p>
+          Google Sheets is a trademark of Google LLC. Use of this trademark is
+          subject to Google Permissions.
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
